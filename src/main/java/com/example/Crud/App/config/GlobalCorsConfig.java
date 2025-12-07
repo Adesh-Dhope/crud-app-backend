@@ -10,7 +10,7 @@ public class GlobalCorsConfig implements WebMvcConfigurer {
     @Override
     public void addCorsMappings(CorsRegistry registry) {
         registry.addMapping("/**")  // Allow all APIs
-                .allowedOrigins("http://localhost:5173") // Your React frontend
+                .allowedOrigins("http://localhost:5173","https://springboot-crud-app.vercel.app/") // Your React frontend
                 .allowedMethods("GET", "POST", "PUT", "DELETE", "OPTIONS")
                 .allowedHeaders("*")
                 .allowCredentials(true);  // If sending cookies/token
